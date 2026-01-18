@@ -17,7 +17,7 @@
     "headlessui": "^0.0.0",
     "leaflet": "^1.9.4",
     "locomotive-scroll": "^4.1.4",
-    "next": "15.0.3",
+    "next": "15.0.7",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-horizontal-scrolling-menu": "^8.2.0",
